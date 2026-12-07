@@ -1,0 +1,52 @@
+{
+  "BoW": {
+    "model": "Multinomial NB",
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "matrix": [
+      [
+        69,
+        1,
+        6
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        11,
+        1,
+        58
+      ]
+    ]
+  },
+  "TF-IDF": {
+    "model": "Multinomial NB",
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "matrix": [
+      [
+        71,
+        0,
+        5
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        11,
+        0,
+        59
+      ]
+    ]
+  }
+}
